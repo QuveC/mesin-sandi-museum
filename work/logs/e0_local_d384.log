@@ -1,0 +1,34 @@
+11-30 11:11:30 | exp=e0_local_d384 device=NVIDIA GeForce RTX 4050 Laptop GPU amp=torch.bfloat16 params=10.67M train_machines=29100 eval_queries=1200
+11-30 11:11:30 | cfg {"exp": "e0_local_d384", "split": "split_v1.json", "seed": 42, "d_model": 384, "n_layers": 6, "n_heads": 6, "dropout": 0.0, "lr": 0.0008, "min_lr_ratio": 0.05, "wd": 0.1, "beta2": 0.95, "warmup": 500, "total_steps": 18000, "tokens_per_batch": 12000, "grad_clip": 1.0, "p_tlike": 0.5, "max_queries": 3, "wf": 1.0, "wq": 1.0, "eval_every": 3000, "eval_T_machines": 200, "eval_TR_machines": 200, "eval_beam": 2, "ckpt_minutes": 10.0, "max_hours": 11.0, "log_every": 200, "amp": "auto", "compile": false, "data_dir": null}
+11-30 11:11:59 | step 200 loss 2.5297 acc 0.2927 lr 3.22e-04 54.5k tok/s bs~11x1056
+11-30 11:12:28 | step 400 loss 1.8076 acc 0.5339 lr 6.42e-04 55.8k tok/s bs~10x1152
+11-30 11:12:57 | step 600 loss 1.5926 acc 0.5988 lr 8.00e-04 55.7k tok/s bs~11x1024
+11-30 11:13:26 | step 800 loss 1.4319 acc 0.6415 lr 7.99e-04 56.6k tok/s bs~9x1264
+11-30 11:13:56 | step 1000 loss 1.3379 acc 0.6626 lr 7.98e-04 54.3k tok/s bs~11x1072
+11-30 11:14:27 | step 1200 loss 1.2819 acc 0.6727 lr 7.97e-04 51.8k tok/s bs~10x1144
+11-30 11:14:58 | step 1400 loss 1.1951 acc 0.6919 lr 7.95e-04 51.9k tok/s bs~11x1072
+11-30 11:15:31 | step 1600 loss 1.1208 acc 0.7092 lr 7.93e-04 49.9k tok/s bs~9x1328
+11-30 11:16:04 | step 1800 loss 1.0339 acc 0.7318 lr 7.90e-04 49.9k tok/s bs~11x1064
+11-30 11:16:39 | step 2000 loss 0.9666 acc 0.7461 lr 7.86e-04 46.1k tok/s bs~11x1048
+11-30 11:17:13 | step 2200 loss 0.9502 acc 0.7464 lr 7.82e-04 47.7k tok/s bs~10x1136
+11-30 11:17:46 | step 2400 loss 0.9219 acc 0.7511 lr 7.78e-04 49.0k tok/s bs~11x1032
+11-30 11:18:18 | step 2600 loss 0.9067 acc 0.7539 lr 7.73e-04 49.8k tok/s bs~10x1072
+11-30 11:18:52 | step 2800 loss 0.8693 acc 0.7627 lr 7.68e-04 49.5k tok/s bs~11x1024
+11-30 11:19:25 | step 3000 loss 0.8549 acc 0.7665 lr 7.62e-04 48.7k tok/s bs~9x1240
+11-30 11:20:30 | EVAL step 3000: val_loss 0.8378 | CV-T 0.3420 CV-TR 0.3350 CV 0.3413 | acc@1 T 0.2660 | 65s
+11-30 11:20:30 |   new best -> C:\backup file d\lomba\task-3\work\ckpt\e0_local_d384\best.pt
+11-30 11:21:03 | step 3200 loss 0.8424 acc 0.7680 lr 7.56e-04 16.5k tok/s bs~11x1088
+11-30 11:21:36 | checkpoint saved at step 3312
+11-30 11:22:00 | step 3400 loss 0.8290 acc 0.7721 lr 7.50e-04 29.1k tok/s bs~12x944
+11-30 11:22:55 | step 3600 loss 0.8160 acc 0.7734 lr 7.43e-04 29.2k tok/s bs~10x1104
+11-30 11:23:53 | step 3800 loss 0.8180 acc 0.7724 lr 7.35e-04 28.3k tok/s bs~9x1216
+11-30 11:24:44 | step 4000 loss 0.7820 acc 0.7822 lr 7.27e-04 32.0k tok/s bs~10x1168
+11-30 11:25:40 | step 4200 loss 0.7785 acc 0.7832 lr 7.19e-04 29.0k tok/s bs~11x1072
+11-30 11:26:31 | step 4400 loss 0.7820 acc 0.7813 lr 7.11e-04 32.3k tok/s bs~10x1136
+11-30 11:27:26 | step 4600 loss 0.7738 acc 0.7830 lr 7.02e-04 29.0k tok/s bs~9x1264
+11-30 11:28:20 | step 4800 loss 0.7537 acc 0.7890 lr 6.92e-04 30.6k tok/s bs~11x1040
+11-30 11:29:37 | step 5000 loss 0.7465 acc 0.7916 lr 6.83e-04 21.0k tok/s bs~12x992
+11-30 11:31:05 | step 5200 loss 0.7426 acc 0.7921 lr 6.73e-04 18.4k tok/s bs~11x1072
+11-30 11:31:39 | checkpoint saved at step 5272
+11-30 11:32:36 | step 5400 loss 0.7284 acc 0.7952 lr 6.62e-04 17.9k tok/s bs~11x1088
+11-30 11:33:48 | step 5600 loss 0.7202 acc 0.7978 lr 6.52e-04 23.0k tok/s bs~10x1136

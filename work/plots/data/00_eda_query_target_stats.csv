@@ -1,0 +1,6 @@
+statistic,value
+train: last word of query row appears in rows 00-07,0.0
+train: non-last query words appear in rows 00-07,0.49929682279693255
+train: query target == input word,0.0
+train: query target same length as input,0.516483660130719
+test (aggregate): last query word appears in its support,0.0

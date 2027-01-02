@@ -1,0 +1,27 @@
+DATA_DIR C:\backup file d\lomba\task-3 | WORK_DIR C:\backup file d\lomba\task-3/work | SMOKE False
+GPU NVIDIA GeForce RTX 4050 Laptop GPU (6 GB) | AMP torch.bfloat16 | torch 2.10.0+cu128
+[{'exp': 'kebersamaan_v1', 'hours': 6.0, 'n_layers': 8, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m2', 'hours': 7.0, 'n_layers': 12, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}] {'modes': 'AB', 'beam': 8, 'beam_A': 4, 'n_perm': 1, 'ttt_steps': 0, 'ttt_lr': 0.0001, 'ttt_batch': 8, 'ttt_max_rows': 7} | RUN_MODE = train | final model: C:\backup file d\lomba\task-3/work/kebersamaan_Task3_model.pt
+train (53300, 4) | test (9800, 5) | sample (4700, 3)
+holdout 1500 | TR-sim 1500 | train machines 2600 | train rows 32300
+example episode length 682 | first tokens: <bos> <s> nakuyot > fauuiod | misa > fica | gimri > qifti | yilmikli > iivkiuri | dukol > nuuov | teklore > re
+parameters: 38.61M
+100 1.11s/m
+200 1.00s/m
+300 0.83s/m
+400 0.69s/m
+A4                                   T 0.7330 TR 0.7350 CV 0.7332
+A8                                   T 0.7510 TR 0.7450 CV 0.7504
+A4+B8                                T 0.7590 TR 0.7150 CV 0.7548
+A8+B8                                T 0.7620 TR 0.7150 CV 0.7575
+best A8+B8 + last A4+B8              T 0.7680 TR 0.7450 CV 0.7658
+best (A4x4,A8,B8x4) + last x2        T 0.7710 TR 0.7450 CV 0.7685
+best+last A4+B8 perm0                T 0.7670 TR 0.7450 CV 0.7649
+kind         T     TR
+n_words              
+1        0.850  0.860
+2        0.760  0.808
+3        0.803  0.667
+4        0.729  0.686
+5        0.761  0.727
+6        0.671  0.760
+7        0.759  0.600

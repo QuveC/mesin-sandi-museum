@@ -1,0 +1,17 @@
+{
+ "exp": "kebersamaan_v1",
+ "ckpt_step": 28000,
+ "infer": {
+  "beam": 4,
+  "n_perm": 1,
+  "ttt_steps": 20,
+  "ttt_lr": 0.0001,
+  "ttt_batch": 8
+ },
+ "cv": {
+  "acc_T": 0.704,
+  "acc_TR": 0.69,
+  "cv": 0.7026595744680851
+ },
+ "date": "2026-11-30 13:31:26.932193"
+}

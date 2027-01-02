@@ -1,0 +1,285 @@
+11-30 05:20:14 | benchmark 0.491s/step -> total_steps 40476 for 6.0h
+11-30 05:22:05 | step 200/40476 loss 2.6383 acc 0.2519 lr 1.01e-04 28.4k tok/s
+11-30 05:24:00 | step 400/40476 loss 1.7536 acc 0.5483 lr 2.01e-04 27.6k tok/s
+11-30 05:25:55 | step 600/40476 loss 1.4215 acc 0.6437 lr 3.00e-04 27.4k tok/s
+11-30 05:27:49 | step 800/40476 loss 1.2734 acc 0.6750 lr 4.01e-04 27.8k tok/s
+11-30 05:29:44 | step 1000/40476 loss 1.1282 acc 0.7040 lr 5.00e-04 27.4k tok/s
+11-30 05:31:39 | step 1200/40476 loss 0.9945 acc 0.7323 lr 5.00e-04 27.5k tok/s
+11-30 05:33:34 | step 1400/40476 loss 0.9177 acc 0.7473 lr 5.00e-04 27.8k tok/s
+11-30 05:35:16 | checkpoint step 1576 (0.25h trained)
+11-30 05:35:30 | step 1600/40476 loss 0.8547 acc 0.7621 lr 5.00e-04 27.2k tok/s
+11-30 05:37:24 | step 1800/40476 loss 0.8151 acc 0.7714 lr 5.00e-04 27.8k tok/s
+11-30 05:39:18 | step 2000/40476 loss 0.7866 acc 0.7776 lr 4.99e-04 27.7k tok/s
+11-30 05:40:06 | EVAL step 2000: val_loss 0.7592 | CV-T 0.4080 CV-TR 0.3900 CV 0.4063
+11-30 05:40:06 |   new best -> /content/drive/MyDrive/task-3/work/ckpt/kebersamaan_v1/best.pt
+11-30 05:42:02 | step 2200/40476 loss 0.7496 acc 0.7883 lr 4.99e-04 19.4k tok/s
+11-30 05:43:56 | step 2400/40476 loss 0.7391 acc 0.7907 lr 4.99e-04 27.5k tok/s
+11-30 05:45:50 | step 2600/40476 loss 0.7132 acc 0.7985 lr 4.98e-04 27.7k tok/s
+11-30 05:47:44 | step 2800/40476 loss 0.7028 acc 0.8004 lr 4.98e-04 27.8k tok/s
+11-30 05:49:38 | step 3000/40476 loss 0.6826 acc 0.8070 lr 4.97e-04 27.9k tok/s
+11-30 05:50:19 | checkpoint step 3068 (0.50h trained)
+11-30 05:51:35 | step 3200/40476 loss 0.6418 acc 0.8196 lr 4.96e-04 27.2k tok/s
+11-30 05:53:28 | step 3400/40476 loss 0.6401 acc 0.8209 lr 4.96e-04 27.7k tok/s
+11-30 05:55:22 | step 3600/40476 loss 0.6198 acc 0.8281 lr 4.95e-04 27.7k tok/s
+11-30 05:57:16 | step 3800/40476 loss 0.6084 acc 0.8312 lr 4.94e-04 27.7k tok/s
+11-30 05:59:10 | step 4000/40476 loss 0.5979 acc 0.8355 lr 4.93e-04 27.7k tok/s
+11-30 05:59:58 | EVAL step 4000: val_loss 0.6032 | CV-T 0.5430 CV-TR 0.5600 CV 0.5446
+11-30 05:59:58 |   new best -> /content/drive/MyDrive/task-3/work/ckpt/kebersamaan_v1/best.pt
+11-30 06:01:52 | step 4200/40476 loss 0.5887 acc 0.8380 lr 4.92e-04 19.6k tok/s
+11-30 06:03:47 | step 4400/40476 loss 0.5711 acc 0.8429 lr 4.91e-04 27.6k tok/s
+11-30 06:05:29 | checkpoint step 4561 (0.75h trained)
+11-30 06:05:51 | step 4600/40476 loss 0.5661 acc 0.8438 lr 4.90e-04 25.7k tok/s
+11-30 06:07:45 | step 4800/40476 loss 0.5678 acc 0.8430 lr 4.89e-04 27.6k tok/s
+11-30 06:09:38 | step 5000/40476 loss 0.5598 acc 0.8448 lr 4.88e-04 28.0k tok/s
+11-30 06:11:32 | step 5200/40476 loss 0.5516 acc 0.8472 lr 4.87e-04 27.8k tok/s
+11-30 06:13:26 | step 5400/40476 loss 0.5407 acc 0.8501 lr 4.86e-04 27.5k tok/s
+11-30 06:15:20 | step 5600/40476 loss 0.5451 acc 0.8483 lr 4.84e-04 27.6k tok/s
+11-30 06:17:14 | step 5800/40476 loss 0.5406 acc 0.8495 lr 4.83e-04 27.7k tok/s
+11-30 06:19:08 | step 6000/40476 loss 0.5358 acc 0.8508 lr 4.81e-04 27.7k tok/s
+11-30 06:19:57 | EVAL step 6000: val_loss 0.5748 | CV-T 0.5870 CV-TR 0.5750 CV 0.5859
+11-30 06:19:58 |   new best -> /content/drive/MyDrive/task-3/work/ckpt/kebersamaan_v1/best.pt
+11-30 06:20:31 | checkpoint step 6053 (1.00h trained)
+11-30 06:21:55 | step 6200/40476 loss 0.5283 acc 0.8524 lr 4.80e-04 19.0k tok/s
+11-30 06:23:48 | step 6400/40476 loss 0.5205 acc 0.8544 lr 4.78e-04 28.1k tok/s
+11-30 06:25:42 | step 6600/40476 loss 0.5115 acc 0.8575 lr 4.77e-04 27.8k tok/s
+11-30 06:27:37 | step 6800/40476 loss 0.5095 acc 0.8578 lr 4.75e-04 27.8k tok/s
+11-30 06:29:31 | step 7000/40476 loss 0.5018 acc 0.8596 lr 4.73e-04 27.6k tok/s
+11-30 06:31:26 | step 7200/40476 loss 0.5002 acc 0.8604 lr 4.72e-04 27.7k tok/s
+11-30 06:33:20 | step 7400/40476 loss 0.5001 acc 0.8602 lr 4.70e-04 27.7k tok/s
+11-30 06:35:13 | step 7600/40476 loss 0.5028 acc 0.8587 lr 4.68e-04 28.0k tok/s
+11-30 06:35:34 | checkpoint step 7632 (1.25h trained)
+11-30 06:37:10 | step 7800/40476 loss 0.4914 acc 0.8627 lr 4.66e-04 27.1k tok/s
+11-30 06:39:04 | step 8000/40476 loss 0.4855 acc 0.8643 lr 4.64e-04 27.6k tok/s
+11-30 06:39:53 | EVAL step 8000: val_loss 0.5129 | CV-T 0.5950 CV-TR 0.6800 CV 0.6031
+11-30 06:39:54 |   new best -> /content/drive/MyDrive/task-3/work/ckpt/kebersamaan_v1/best.pt
+11-30 06:41:48 | step 8200/40476 loss 0.4854 acc 0.8640 lr 4.62e-04 19.4k tok/s
+11-30 06:43:42 | step 8400/40476 loss 0.4809 acc 0.8650 lr 4.60e-04 27.9k tok/s
+11-30 06:45:35 | step 8600/40476 loss 0.4731 acc 0.8681 lr 4.58e-04 28.0k tok/s
+11-30 06:47:28 | step 8800/40476 loss 0.4824 acc 0.8648 lr 4.56e-04 27.6k tok/s
+11-30 06:49:22 | step 9000/40476 loss 0.4718 acc 0.8673 lr 4.53e-04 28.1k tok/s
+11-30 06:50:37 | checkpoint step 9128 (1.51h trained)
+11-30 06:51:18 | step 9200/40476 loss 0.4649 acc 0.8697 lr 4.51e-04 27.3k tok/s
+11-30 06:53:12 | step 9400/40476 loss 0.4655 acc 0.8697 lr 4.49e-04 28.1k tok/s
+11-30 06:55:05 | step 9600/40476 loss 0.4672 acc 0.8688 lr 4.47e-04 27.4k tok/s
+11-30 06:56:59 | step 9800/40476 loss 0.4637 acc 0.8698 lr 4.44e-04 27.9k tok/s
+11-30 06:58:52 | step 10000/40476 loss 0.4534 acc 0.8729 lr 4.42e-04 27.9k tok/s
+11-30 06:59:43 | EVAL step 10000: val_loss 0.4825 | CV-T 0.6330 CV-TR 0.7000 CV 0.6394
+11-30 06:59:43 |   new best -> /content/drive/MyDrive/task-3/work/ckpt/kebersamaan_v1/best.pt
+11-30 07:01:37 | step 10200/40476 loss 0.4569 acc 0.8720 lr 4.39e-04 19.1k tok/s
+11-30 07:03:30 | step 10400/40476 loss 0.4505 acc 0.8732 lr 4.37e-04 28.0k tok/s
+11-30 07:05:24 | step 10600/40476 loss 0.4543 acc 0.8721 lr 4.34e-04 27.7k tok/s
+11-30 07:05:40 | checkpoint step 10623 (1.76h trained)
+11-30 07:07:21 | step 10800/40476 loss 0.4501 acc 0.8732 lr 4.31e-04 27.4k tok/s
+11-30 07:09:15 | step 11000/40476 loss 0.4507 acc 0.8728 lr 4.29e-04 27.8k tok/s
+11-30 07:11:08 | step 11200/40476 loss 0.4356 acc 0.8775 lr 4.26e-04 27.9k tok/s
+11-30 07:13:01 | step 11400/40476 loss 0.4412 acc 0.8756 lr 4.23e-04 28.0k tok/s
+11-30 07:14:55 | step 11600/40476 loss 0.4455 acc 0.8745 lr 4.20e-04 27.9k tok/s
+11-30 07:16:48 | step 11800/40476 loss 0.4318 acc 0.8787 lr 4.18e-04 28.0k tok/s
+11-30 07:18:42 | step 12000/40476 loss 0.4326 acc 0.8781 lr 4.15e-04 27.9k tok/s
+11-30 07:19:32 | EVAL step 12000: val_loss 0.4626 | CV-T 0.6520 CV-TR 0.7350 CV 0.6599
+11-30 07:19:33 |   new best -> /content/drive/MyDrive/task-3/work/ckpt/kebersamaan_v1/best.pt
+11-30 07:20:42 | checkpoint step 12116 (2.01h trained)
+11-30 07:21:30 | step 12200/40476 loss 0.4383 acc 0.8762 lr 4.12e-04 18.8k tok/s
+11-30 07:23:24 | step 12400/40476 loss 0.4305 acc 0.8785 lr 4.09e-04 27.9k tok/s
+11-30 07:25:18 | step 12600/40476 loss 0.4277 acc 0.8794 lr 4.06e-04 27.9k tok/s
+11-30 07:27:12 | step 12800/40476 loss 0.4213 acc 0.8815 lr 4.03e-04 27.5k tok/s
+11-30 07:29:06 | step 13000/40476 loss 0.4284 acc 0.8791 lr 4.00e-04 27.6k tok/s
+11-30 07:31:00 | step 13200/40476 loss 0.4212 acc 0.8813 lr 3.97e-04 27.8k tok/s
+11-30 07:32:54 | step 13400/40476 loss 0.4180 acc 0.8818 lr 3.93e-04 27.8k tok/s
+11-30 07:34:48 | step 13600/40476 loss 0.4156 acc 0.8823 lr 3.90e-04 28.0k tok/s
+11-30 07:35:45 | checkpoint step 13697 (2.26h trained)
+11-30 07:36:44 | step 13800/40476 loss 0.4076 acc 0.8855 lr 3.87e-04 27.3k tok/s
+11-30 07:38:37 | step 14000/40476 loss 0.4142 acc 0.8831 lr 3.84e-04 27.8k tok/s
+11-30 07:39:26 | EVAL step 14000: val_loss 0.4445 | CV-T 0.6620 CV-TR 0.7200 CV 0.6676
+11-30 07:39:27 |   new best -> /content/drive/MyDrive/task-3/work/ckpt/kebersamaan_v1/best.pt
+11-30 07:41:21 | step 14200/40476 loss 0.4089 acc 0.8849 lr 3.81e-04 19.3k tok/s
+11-30 07:43:14 | step 14400/40476 loss 0.4026 acc 0.8862 lr 3.77e-04 27.8k tok/s
+11-30 07:45:08 | step 14600/40476 loss 0.4061 acc 0.8851 lr 3.74e-04 27.7k tok/s
+11-30 07:47:02 | step 14800/40476 loss 0.4110 acc 0.8835 lr 3.71e-04 27.6k tok/s
+11-30 07:48:56 | step 15000/40476 loss 0.4108 acc 0.8833 lr 3.67e-04 28.0k tok/s
+11-30 07:50:50 | checkpoint step 15193 (2.51h trained)
+11-30 07:50:54 | step 15200/40476 loss 0.4035 acc 0.8857 lr 3.64e-04 27.1k tok/s
+11-30 07:52:48 | step 15400/40476 loss 0.3972 acc 0.8878 lr 3.60e-04 27.7k tok/s
+11-30 07:54:41 | step 15600/40476 loss 0.4036 acc 0.8853 lr 3.57e-04 27.8k tok/s
+11-30 07:56:34 | step 15800/40476 loss 0.3959 acc 0.8884 lr 3.53e-04 28.0k tok/s
+11-30 07:58:28 | step 16000/40476 loss 0.3982 acc 0.8871 lr 3.50e-04 27.6k tok/s
+11-30 07:59:17 | EVAL step 16000: val_loss 0.4193 | CV-T 0.6840 CV-TR 0.6850 CV 0.6841
+11-30 07:59:17 |   new best -> /content/drive/MyDrive/task-3/work/ckpt/kebersamaan_v1/best.pt
+11-30 08:01:11 | step 16200/40476 loss 0.3972 acc 0.8877 lr 3.46e-04 19.4k tok/s
+11-30 08:03:05 | step 16400/40476 loss 0.3917 acc 0.8889 lr 3.43e-04 27.8k tok/s
+11-30 08:04:59 | step 16600/40476 loss 0.3881 acc 0.8900 lr 3.39e-04 27.9k tok/s
+11-30 08:05:52 | checkpoint step 16690 (2.76h trained)
+11-30 08:06:55 | step 16800/40476 loss 0.3904 acc 0.8894 lr 3.36e-04 27.2k tok/s
+11-30 08:08:49 | step 17000/40476 loss 0.3847 acc 0.8909 lr 3.32e-04 27.8k tok/s
+11-30 08:10:42 | step 17200/40476 loss 0.3850 acc 0.8908 lr 3.28e-04 27.9k tok/s
+11-30 08:12:35 | step 17400/40476 loss 0.3820 acc 0.8919 lr 3.25e-04 28.0k tok/s
+11-30 08:14:28 | step 17600/40476 loss 0.3835 acc 0.8909 lr 3.21e-04 27.9k tok/s
+11-30 08:16:22 | step 17800/40476 loss 0.3779 acc 0.8926 lr 3.18e-04 27.9k tok/s
+11-30 08:18:16 | step 18000/40476 loss 0.3839 acc 0.8910 lr 3.14e-04 28.0k tok/s
+11-30 08:19:06 | EVAL step 18000: val_loss 0.4310 | CV-T 0.6960 CV-TR 0.7050 CV 0.6969
+11-30 08:19:07 |   new best -> /content/drive/MyDrive/task-3/work/ckpt/kebersamaan_v1/best.pt
+11-30 08:20:55 | checkpoint step 18186 (3.01h trained)
+11-30 08:21:03 | step 18200/40476 loss 0.3780 acc 0.8925 lr 3.10e-04 18.8k tok/s
+11-30 08:23:04 | step 18400/40476 loss 0.3767 acc 0.8931 lr 3.06e-04 27.5k tok/s
+11-30 08:24:58 | step 18600/40476 loss 0.3766 acc 0.8922 lr 3.03e-04 27.7k tok/s
+11-30 08:26:52 | step 18800/40476 loss 0.3723 acc 0.8938 lr 2.99e-04 27.8k tok/s
+11-30 08:28:46 | step 19000/40476 loss 0.3753 acc 0.8931 lr 2.95e-04 27.8k tok/s
+11-30 08:30:40 | step 19200/40476 loss 0.3757 acc 0.8924 lr 2.91e-04 27.7k tok/s
+11-30 08:32:33 | step 19400/40476 loss 0.3699 acc 0.8948 lr 2.88e-04 28.0k tok/s
+11-30 08:34:27 | step 19600/40476 loss 0.3705 acc 0.8943 lr 2.84e-04 27.6k tok/s
+11-30 08:36:03 | checkpoint step 19754 (3.26h trained)
+11-30 08:36:30 | step 19800/40476 loss 0.3687 acc 0.8942 lr 2.80e-04 26.1k tok/s
+11-30 08:38:25 | step 20000/40476 loss 0.3687 acc 0.8946 lr 2.76e-04 27.8k tok/s
+11-30 08:39:15 | EVAL step 20000: val_loss 0.4434 | CV-T 0.7050 CV-TR 0.7550 CV 0.7098
+11-30 08:39:15 |   new best -> /content/drive/MyDrive/task-3/work/ckpt/kebersamaan_v1/best.pt
+11-30 08:41:10 | step 20200/40476 loss 0.3674 acc 0.8956 lr 2.73e-04 19.1k tok/s
+11-30 08:43:04 | step 20400/40476 loss 0.3691 acc 0.8948 lr 2.69e-04 28.0k tok/s
+11-30 08:44:58 | step 20600/40476 loss 0.3576 acc 0.8979 lr 2.65e-04 27.9k tok/s
+11-30 08:46:52 | step 20800/40476 loss 0.3611 acc 0.8971 lr 2.61e-04 27.6k tok/s
+11-30 08:48:46 | step 21000/40476 loss 0.3592 acc 0.8972 lr 2.58e-04 27.8k tok/s
+11-30 08:50:39 | step 21200/40476 loss 0.3644 acc 0.8955 lr 2.54e-04 27.9k tok/s
+11-30 08:51:06 | checkpoint step 21244 (3.51h trained)
+11-30 08:52:35 | step 21400/40476 loss 0.3576 acc 0.8978 lr 2.50e-04 27.2k tok/s
+11-30 08:54:28 | step 21600/40476 loss 0.3549 acc 0.8987 lr 2.46e-04 28.0k tok/s
+11-30 08:56:22 | step 21800/40476 loss 0.3588 acc 0.8971 lr 2.42e-04 28.1k tok/s
+11-30 08:58:15 | step 22000/40476 loss 0.3595 acc 0.8973 lr 2.39e-04 28.1k tok/s
+11-30 08:59:05 | EVAL step 22000: val_loss 0.4186 | CV-T 0.7040 CV-TR 0.7650 CV 0.7098
+11-30 08:59:05 |   new best -> /content/drive/MyDrive/task-3/work/ckpt/kebersamaan_v1/best.pt
+11-30 09:00:59 | step 22200/40476 loss 0.3500 acc 0.8994 lr 2.35e-04 19.1k tok/s
+11-30 09:02:52 | step 22400/40476 loss 0.3469 acc 0.9005 lr 2.31e-04 28.1k tok/s
+11-30 09:04:44 | step 22600/40476 loss 0.3505 acc 0.8997 lr 2.27e-04 27.8k tok/s
+11-30 09:06:14 | checkpoint step 22745 (3.76h trained)
+11-30 09:06:45 | step 22800/40476 loss 0.3450 acc 0.9017 lr 2.24e-04 26.2k tok/s
+11-30 09:08:39 | step 23000/40476 loss 0.3441 acc 0.9014 lr 2.20e-04 27.9k tok/s
+11-30 09:10:32 | step 23200/40476 loss 0.3481 acc 0.9002 lr 2.16e-04 28.0k tok/s
+11-30 09:12:24 | step 23400/40476 loss 0.3466 acc 0.9007 lr 2.13e-04 28.1k tok/s
+11-30 09:14:17 | step 23600/40476 loss 0.3438 acc 0.9011 lr 2.09e-04 28.2k tok/s
+11-30 09:16:11 | step 23800/40476 loss 0.3430 acc 0.9015 lr 2.05e-04 28.0k tok/s
+11-30 09:18:04 | step 24000/40476 loss 0.3402 acc 0.9023 lr 2.02e-04 27.8k tok/s
+11-30 09:18:54 | EVAL step 24000: val_loss 0.4168 | CV-T 0.7120 CV-TR 0.7700 CV 0.7176
+11-30 09:18:54 |   new best -> /content/drive/MyDrive/task-3/work/ckpt/kebersamaan_v1/best.pt
+11-30 09:20:48 | step 24200/40476 loss 0.3411 acc 0.9025 lr 1.98e-04 19.2k tok/s
+11-30 09:21:16 | checkpoint step 24246 (4.02h trained)
+11-30 09:22:44 | step 24400/40476 loss 0.3379 acc 0.9032 lr 1.94e-04 27.2k tok/s
+11-30 09:24:36 | step 24600/40476 loss 0.3412 acc 0.9015 lr 1.91e-04 28.0k tok/s
+11-30 09:26:31 | step 24800/40476 loss 0.3414 acc 0.9019 lr 1.87e-04 27.7k tok/s
+11-30 09:28:24 | step 25000/40476 loss 0.3284 acc 0.9061 lr 1.83e-04 27.6k tok/s
+11-30 09:30:18 | step 25200/40476 loss 0.3280 acc 0.9060 lr 1.80e-04 27.6k tok/s
+11-30 09:32:12 | step 25400/40476 loss 0.3348 acc 0.9037 lr 1.76e-04 27.8k tok/s
+11-30 09:34:05 | step 25600/40476 loss 0.3275 acc 0.9057 lr 1.73e-04 28.0k tok/s
+11-30 09:35:59 | step 25800/40476 loss 0.3303 acc 0.9048 lr 1.69e-04 27.8k tok/s
+11-30 09:36:22 | checkpoint step 25831 (4.27h trained)
+11-30 09:37:58 | step 26000/40476 loss 0.3258 acc 0.9062 lr 1.66e-04 26.4k tok/s
+11-30 09:38:48 | EVAL step 26000: val_loss 0.4010 | CV-T 0.7130 CV-TR 0.7450 CV 0.7161
+11-30 09:40:41 | step 26200/40476 loss 0.3275 acc 0.9059 lr 1.62e-04 19.4k tok/s
+11-30 09:42:35 | step 26400/40476 loss 0.3211 acc 0.9076 lr 1.59e-04 27.9k tok/s
+11-30 09:44:28 | step 26600/40476 loss 0.3237 acc 0.9069 lr 1.56e-04 28.1k tok/s
+11-30 09:46:22 | step 26800/40476 loss 0.3216 acc 0.9074 lr 1.52e-04 27.8k tok/s
+11-30 09:48:15 | step 27000/40476 loss 0.3199 acc 0.9079 lr 1.49e-04 27.7k tok/s
+11-30 09:50:08 | step 27200/40476 loss 0.3175 acc 0.9086 lr 1.46e-04 27.9k tok/s
+11-30 09:51:25 | checkpoint step 27331 (4.52h trained)
+11-30 09:52:04 | step 27400/40476 loss 0.3214 acc 0.9072 lr 1.42e-04 27.1k tok/s
+11-30 09:53:58 | step 27600/40476 loss 0.3200 acc 0.9079 lr 1.39e-04 27.8k tok/s
+11-30 09:55:52 | step 27800/40476 loss 0.3189 acc 0.9080 lr 1.36e-04 28.1k tok/s
+11-30 09:57:46 | step 28000/40476 loss 0.3206 acc 0.9076 lr 1.33e-04 27.5k tok/s
+11-30 09:58:35 | EVAL step 28000: val_loss 0.4084 | CV-T 0.7180 CV-TR 0.7900 CV 0.7249
+11-30 09:58:36 |   new best -> /content/drive/MyDrive/task-3/work/ckpt/kebersamaan_v1/best.pt
+11-30 10:00:30 | step 28200/40476 loss 0.3155 acc 0.9090 lr 1.30e-04 19.2k tok/s
+11-30 10:02:23 | step 28400/40476 loss 0.3147 acc 0.9089 lr 1.26e-04 27.9k tok/s
+11-30 10:04:17 | step 28600/40476 loss 0.3115 acc 0.9099 lr 1.23e-04 27.7k tok/s
+11-30 10:06:10 | step 28800/40476 loss 0.3121 acc 0.9100 lr 1.20e-04 27.8k tok/s
+11-30 10:06:28 | checkpoint step 28826 (4.77h trained)
+11-30 10:08:07 | step 29000/40476 loss 0.3160 acc 0.9085 lr 1.17e-04 27.1k tok/s
+11-30 10:10:01 | step 29200/40476 loss 0.3110 acc 0.9103 lr 1.14e-04 27.8k tok/s
+11-30 10:11:55 | step 29400/40476 loss 0.3049 acc 0.9121 lr 1.11e-04 27.9k tok/s
+11-30 10:13:49 | step 29600/40476 loss 0.3054 acc 0.9119 lr 1.09e-04 27.6k tok/s
+11-30 10:15:42 | step 29800/40476 loss 0.3061 acc 0.9116 lr 1.06e-04 27.7k tok/s
+11-30 10:17:37 | step 30000/40476 loss 0.3053 acc 0.9123 lr 1.03e-04 27.7k tok/s
+11-30 10:18:27 | EVAL step 30000: val_loss 0.4172 | CV-T 0.7090 CV-TR 0.7600 CV 0.7139
+11-30 10:20:21 | step 30200/40476 loss 0.3039 acc 0.9119 lr 1.00e-04 19.2k tok/s
+11-30 10:21:35 | checkpoint step 30319 (5.02h trained)
+11-30 10:22:22 | step 30400/40476 loss 0.3022 acc 0.9126 lr 9.74e-05 26.4k tok/s
+11-30 10:24:15 | step 30600/40476 loss 0.3015 acc 0.9128 lr 9.47e-05 27.8k tok/s
+11-30 10:26:09 | step 30800/40476 loss 0.3033 acc 0.9124 lr 9.20e-05 27.7k tok/s
+11-30 10:28:03 | step 31000/40476 loss 0.3012 acc 0.9125 lr 8.94e-05 27.8k tok/s
+11-30 10:53:13 | RESUME from step 30319 / 40476 (best CV 0.7249)
+11-30 10:53:55 | step 30400/40476 loss 0.3026 acc 0.9121 lr 9.74e-05 30.9k tok/s
+11-30 10:55:45 | step 30600/40476 loss 0.3015 acc 0.9128 lr 9.47e-05 28.8k tok/s
+11-30 10:57:34 | step 30800/40476 loss 0.3033 acc 0.9124 lr 9.20e-05 28.9k tok/s
+11-30 10:59:23 | step 31000/40476 loss 0.3012 acc 0.9125 lr 8.94e-05 28.9k tok/s
+11-30 11:01:11 | step 31200/40476 loss 0.3002 acc 0.9129 lr 8.68e-05 29.1k tok/s
+11-30 11:03:01 | step 31400/40476 loss 0.2970 acc 0.9145 lr 8.43e-05 28.9k tok/s
+11-30 11:04:50 | step 31600/40476 loss 0.3012 acc 0.9127 lr 8.18e-05 29.2k tok/s
+11-30 11:06:39 | step 31800/40476 loss 0.3005 acc 0.9132 lr 7.94e-05 29.3k tok/s
+11-30 11:08:23 | checkpoint step 31975 (5.27h trained)
+11-30 11:08:37 | step 32000/40476 loss 0.2974 acc 0.9141 lr 7.70e-05 26.8k tok/s
+11-30 11:09:32 | EVAL step 32000: val_loss 0.3991 | CV-T 0.7110 CV-TR 0.7650 CV 0.7162
+11-30 11:11:20 | step 32200/40476 loss 0.2922 acc 0.9158 lr 7.47e-05 19.9k tok/s
+11-30 11:13:09 | step 32400/40476 loss 0.2911 acc 0.9159 lr 7.24e-05 29.2k tok/s
+11-30 11:14:59 | step 32600/40476 loss 0.2956 acc 0.9144 lr 7.01e-05 28.6k tok/s
+11-30 11:16:47 | step 32800/40476 loss 0.2925 acc 0.9152 lr 6.80e-05 29.1k tok/s
+11-30 11:18:36 | step 33000/40476 loss 0.2913 acc 0.9157 lr 6.58e-05 29.1k tok/s
+11-30 11:20:23 | step 33200/40476 loss 0.2872 acc 0.9168 lr 6.37e-05 29.0k tok/s
+11-30 11:22:11 | step 33400/40476 loss 0.2894 acc 0.9165 lr 6.17e-05 29.4k tok/s
+11-30 11:23:26 | checkpoint step 33533 (5.52h trained)
+11-30 11:24:03 | step 33600/40476 loss 0.2872 acc 0.9171 lr 5.97e-05 28.5k tok/s
+11-30 11:25:51 | step 33800/40476 loss 0.2893 acc 0.9162 lr 5.77e-05 29.1k tok/s
+11-30 11:27:39 | step 34000/40476 loss 0.2855 acc 0.9174 lr 5.58e-05 29.5k tok/s
+11-30 11:28:29 | EVAL step 34000: val_loss 0.4099 | CV-T 0.7120 CV-TR 0.7850 CV 0.7190
+11-30 11:30:17 | step 34200/40476 loss 0.2879 acc 0.9168 lr 5.40e-05 20.0k tok/s
+11-30 11:32:05 | step 34400/40476 loss 0.2908 acc 0.9157 lr 5.22e-05 29.3k tok/s
+11-30 11:33:53 | step 34600/40476 loss 0.2873 acc 0.9165 lr 5.05e-05 29.3k tok/s
+11-30 11:35:41 | step 34800/40476 loss 0.2811 acc 0.9188 lr 4.88e-05 29.5k tok/s
+11-30 11:37:31 | step 35000/40476 loss 0.2840 acc 0.9177 lr 4.72e-05 29.0k tok/s
+11-30 11:38:28 | checkpoint step 35102 (5.77h trained)
+11-30 11:39:21 | step 35200/40476 loss 0.2811 acc 0.9187 lr 4.56e-05 28.7k tok/s
+11-30 11:41:10 | step 35400/40476 loss 0.2815 acc 0.9186 lr 4.41e-05 29.3k tok/s
+11-30 11:42:58 | step 35600/40476 loss 0.2783 acc 0.9192 lr 4.27e-05 29.0k tok/s
+11-30 11:44:46 | step 35800/40476 loss 0.2819 acc 0.9186 lr 4.13e-05 29.1k tok/s
+11-30 11:46:34 | step 36000/40476 loss 0.2844 acc 0.9175 lr 3.99e-05 29.2k tok/s
+11-30 11:47:25 | EVAL step 36000: val_loss 0.4407 | CV-T 0.7130 CV-TR 0.7750 CV 0.7189
+11-30 11:49:13 | step 36200/40476 loss 0.2780 acc 0.9195 lr 3.86e-05 19.7k tok/s
+11-30 11:51:02 | step 36400/40476 loss 0.2782 acc 0.9193 lr 3.74e-05 29.2k tok/s
+11-30 11:52:49 | step 36600/40476 loss 0.2790 acc 0.9193 lr 3.62e-05 29.1k tok/s
+11-30 11:53:31 | checkpoint step 36673 (6.03h trained)
+11-30 11:54:40 | step 36800/40476 loss 0.2771 acc 0.9196 lr 3.51e-05 28.6k tok/s
+11-30 11:56:28 | step 37000/40476 loss 0.2772 acc 0.9197 lr 3.40e-05 29.2k tok/s
+11-30 11:58:16 | step 37200/40476 loss 0.2768 acc 0.9200 lr 3.30e-05 29.3k tok/s
+11-30 12:00:04 | step 37400/40476 loss 0.2784 acc 0.9195 lr 3.21e-05 29.7k tok/s
+11-30 12:01:52 | step 37600/40476 loss 0.2771 acc 0.9196 lr 3.12e-05 29.4k tok/s
+11-30 12:03:40 | step 37800/40476 loss 0.2765 acc 0.9199 lr 3.04e-05 29.3k tok/s
+11-30 12:05:27 | step 38000/40476 loss 0.2788 acc 0.9192 lr 2.96e-05 29.2k tok/s
+11-30 12:06:17 | EVAL step 38000: val_loss 0.4184 | CV-T 0.7120 CV-TR 0.7650 CV 0.7171
+11-30 12:08:05 | step 38200/40476 loss 0.2762 acc 0.9200 lr 2.89e-05 19.9k tok/s
+11-30 12:08:33 | checkpoint step 38248 (6.28h trained)
+11-30 12:09:56 | step 38400/40476 loss 0.2735 acc 0.9206 lr 2.82e-05 28.5k tok/s
+11-30 12:11:44 | step 38600/40476 loss 0.2751 acc 0.9203 lr 2.76e-05 29.2k tok/s
+11-30 12:13:32 | step 38800/40476 loss 0.2784 acc 0.9190 lr 2.71e-05 29.3k tok/s
+11-30 12:15:20 | step 39000/40476 loss 0.2717 acc 0.9217 lr 2.66e-05 29.8k tok/s
+11-30 12:17:08 | step 39200/40476 loss 0.2724 acc 0.9209 lr 2.62e-05 29.5k tok/s
+11-30 12:18:55 | step 39400/40476 loss 0.2745 acc 0.9204 lr 2.59e-05 29.3k tok/s
+11-30 12:20:44 | step 39600/40476 loss 0.2763 acc 0.9195 lr 2.56e-05 29.3k tok/s
+11-30 12:22:32 | step 39800/40476 loss 0.2703 acc 0.9215 lr 2.53e-05 29.1k tok/s
+11-30 12:23:36 | checkpoint step 39914 (6.53h trained)
+11-30 12:24:22 | step 40000/40476 loss 0.2712 acc 0.9213 lr 2.52e-05 28.6k tok/s
+11-30 12:25:13 | EVAL step 40000: val_loss 0.4072 | CV-T 0.7120 CV-TR 0.7750 CV 0.7180
+11-30 12:27:02 | step 40200/40476 loss 0.2738 acc 0.9210 lr 2.51e-05 19.9k tok/s
+11-30 12:28:50 | step 40400/40476 loss 0.2696 acc 0.9221 lr 2.50e-05 29.3k tok/s
+11-30 12:30:18 | EVAL step 40476: val_loss 0.4242 | CV-T 0.7090 CV-TR 0.7800 CV 0.7158
+11-30 12:30:26 | checkpoint step 40476 (6.64h trained)
+11-30 12:30:33 | loaded best.pt: step 28000 | subset CV 0.7249
+11-30 12:30:33 | chosen inference settings: {'beam': 4, 'n_perm': 1, 'ttt_steps': 20, 'ttt_lr': 0.0001, 'ttt_batch': 8}
+11-30 12:42:07 | REPORT CV: T 0.7040 | TR 0.6900 | combined 0.7027 (694s)
+11-30 12:42:09 | test: 1000 machines, 4700 queries, settings {'beam': 4, 'n_perm': 1, 'ttt_steps': 20, 'ttt_lr': 0.0001, 'ttt_batch': 8}
+11-30 12:46:37 |   inference 100/1000 | 2.68s/machine | ETA 40.2 min
+11-30 12:51:00 |   inference 200/1000 | 2.66s/machine | ETA 35.4 min
+11-30 12:55:30 |   inference 300/1000 | 2.67s/machine | ETA 31.2 min
+11-30 12:59:50 |   inference 400/1000 | 2.65s/machine | ETA 26.5 min
+11-30 13:04:16 |   inference 500/1000 | 2.66s/machine | ETA 22.1 min
+11-30 13:08:41 |   inference 600/1000 | 2.65s/machine | ETA 17.7 min
+11-30 13:13:05 |   inference 700/1000 | 2.65s/machine | ETA 13.3 min
+11-30 13:17:29 |   inference 800/1000 | 2.65s/machine | ETA 8.8 min
+11-30 13:23:35 |   inference 900/1000 | 2.76s/machine | ETA 4.6 min
+11-30 13:31:26 |   inference 1000/1000 | 2.96s/machine | ETA 0.0 min
+11-30 13:31:26 | test inference done in 49.3 min
+11-30 13:31:26 | SAVED /content/drive/MyDrive/task-3/work/submission.csv | rows 4700 | format OK | local CV 0.7027

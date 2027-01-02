@@ -1,0 +1,117 @@
+DATA_DIR C:\backup file d\lomba\task-3 | WORK_DIR C:\backup file d\lomba\task-3/work | Colab False | Kaggle False | SMOKE False
+GPU NVIDIA GeForce RTX 4050 Laptop GPU (6 GB) | AMP torch.bfloat16 | torch 2.10.0+cu128
+[{'exp': 'kebersamaan_v1', 'hours': 6.0, 'n_layers': 8, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m2', 'hours': 7.0, 'n_layers': 12, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m3', 'hours': 2.75, 'n_layers': 8, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m4', 'hours': 2.75, 'n_layers': 8, 'dropout': 0.0, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m5', 'hours': 2.75, 'n_layers': 10, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m6', 'hours': 2.75, 'n_layers': 8, 'd_model': 640, 'n_heads': 10, 'dropout': 0.1, 'lr': 0.0004, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m7', 'hours': 2.75, 'n_layers': 8, 'dropout': 0.05, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m8', 'hours': 2.75, 'n_layers': 10, 'dropout': 0.0, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m9', 'hours': 5.0, 'n_layers': 8, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m10', 'hours': 5.0, 'n_layers': 10, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m11', 'hours': 5.0, 'n_layers': 8, 'dropout': 0.0, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m12', 'hours': 5.0, 'n_layers': 8, 'd_model': 640, 'n_heads': 10, 'dropout': 0.1, 'lr': 0.0004, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_f1', 'hours': 5.0, 'n_layers': 8, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None, 'feats': True}, {'exp': 'kebersamaan_f2', 'hours': 2.75, 'n_layers': 8, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None, 'feats': True}, {'exp': 'kebersamaan_f3', 'hours': 2.75, 'n_layers': 10, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None, 'feats': True}, {'exp': 'kebersamaan_f4', 'hours': 2.75, 'n_layers': 8, 'dropout': 0.0, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None, 'feats': True}, {'exp': 'kebersamaan_f5', 'hours': 2.75, 'n_layers': 8, 'd_model': 640, 'n_heads': 10, 'dropout': 0.1, 'lr': 0.0004, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None, 'feats': True}] {'modes': 'AB', 'beam': 8, 'beam_A': 4, 'n_perm': 1, 'ttt_steps': 0, 'ttt_lr': 0.0001, 'ttt_batch': 8, 'ttt_max_rows': 7, 'wA': 4.0} | RUN_MODE = train | final model: C:\backup file d\lomba\task-3/work/kebersamaan_Task3_model.pt
+train (397800, 4) | test (9800, 5) | sample (4700, 3)
+holdout 1500 | TR-sim 1500 | train machines 29100 | train rows 376800
+example episode length 517 | first tokens: <bos> <s> baboyu > baboyu | amo > aro | pinabo > pirabo | linseme > litsaese | supame > saupare | teklore > te
+parameters: 39.74M
+12-01 15:42:37 | stage kebersamaan_v1 already done -> skipped
+12-01 15:42:37 | stage kebersamaan_m2 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 15:42:37 | stage kebersamaan_m3 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 15:42:37 | stage kebersamaan_m4 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 15:42:37 | stage kebersamaan_m5 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 15:42:37 | stage kebersamaan_m6 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 15:42:37 | stage kebersamaan_m7 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 15:42:37 | stage kebersamaan_m8 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 15:42:37 | stage kebersamaan_m9 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 15:42:37 | stage kebersamaan_m10 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 15:42:37 | stage kebersamaan_m11 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 15:42:37 | stage kebersamaan_m12 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 15:42:37 | === STAGE kebersamaan_f1: {'d_model': 512, 'n_heads': 8, 'wd': 0.1, 'grad_clip': 1.0, 'tokens_per_batch': 12000, 'p_tlike': 0.5, 'max_queries': 3, 'eval_every': 2000, 'eval_T': 200, 'eval_TR': 200, 'eval_beam': 4, 'ckpt_minutes': 15, 'exp': 'kebersamaan_f1', 'hours': 5.0, 'n_layers': 8, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None, 'feats': True}
+12-01 15:43:01 | benchmark 0.495s/step -> total_steps 33432 for 5.0h
+12-01 15:44:06 | step 200/33432 loss 2.7748 acc 0.2088 lr 1.01e-04 25.2k tok/s
+12-01 15:45:10 | step 400/33432 loss 2.1488 acc 0.4173 lr 2.01e-04 25.6k tok/s
+12-01 15:46:14 | step 600/33432 loss 1.6941 acc 0.5700 lr 3.00e-04 25.5k tok/s
+12-01 15:47:17 | step 800/33432 loss 1.5060 acc 0.6248 lr 4.01e-04 25.4k tok/s
+12-01 15:48:20 | step 1000/33432 loss 1.4074 acc 0.6479 lr 5.00e-04 25.5k tok/s
+12-01 15:49:24 | step 1200/33432 loss 1.2979 acc 0.6722 lr 5.00e-04 25.8k tok/s
+12-01 15:50:27 | step 1400/33432 loss 1.2091 acc 0.6894 lr 5.00e-04 25.7k tok/s
+12-01 15:51:31 | step 1600/33432 loss 1.1135 acc 0.7096 lr 5.00e-04 25.7k tok/s
+12-01 15:52:34 | step 1800/33432 loss 1.0479 acc 0.7250 lr 4.99e-04 26.0k tok/s
+12-01 15:53:38 | step 2000/33432 loss 0.9630 acc 0.7441 lr 4.99e-04 25.6k tok/s
+12-01 15:56:11 | EVAL step 2000: val_loss 0.9077 | CV-T 0.3210 CV-TR 0.3350 CV 0.3223
+12-01 15:56:13 |   new best -> C:\backup file d\lomba\task-3/work/ckpt/kebersamaan_f1/best.pt
+12-01 15:57:17 | step 2200/33432 loss 0.9196 acc 0.7519 lr 4.98e-04 7.4k tok/s
+12-01 15:58:07 | checkpoint step 2346 (0.25h trained)
+12-01 15:58:24 | step 2400/33432 loss 0.9131 acc 0.7514 lr 4.98e-04 23.9k tok/s
+12-01 15:59:27 | step 2600/33432 loss 0.8752 acc 0.7590 lr 4.97e-04 25.7k tok/s
+12-01 16:00:30 | step 2800/33432 loss 0.8679 acc 0.7600 lr 4.96e-04 25.4k tok/s
+12-01 16:01:34 | step 3000/33432 loss 0.8484 acc 0.7636 lr 4.96e-04 25.6k tok/s
+12-01 16:02:37 | step 3200/33432 loss 0.8374 acc 0.7655 lr 4.95e-04 25.8k tok/s
+12-01 16:03:40 | step 3400/33432 loss 0.8092 acc 0.7723 lr 4.94e-04 25.9k tok/s
+12-01 16:04:43 | step 3600/33432 loss 0.8056 acc 0.7733 lr 4.93e-04 25.7k tok/s
+12-01 16:05:47 | step 3800/33432 loss 0.7956 acc 0.7745 lr 4.91e-04 25.4k tok/s
+12-01 16:06:51 | step 4000/33432 loss 0.7879 acc 0.7756 lr 4.90e-04 25.7k tok/s
+12-01 16:09:22 | EVAL step 4000: val_loss 0.7828 | CV-T 0.3750 CV-TR 0.3800 CV 0.3755
+12-01 16:09:23 |   new best -> C:\backup file d\lomba\task-3/work/ckpt/kebersamaan_f1/best.pt
+12-01 16:10:27 | step 4200/33432 loss 0.7742 acc 0.7788 lr 4.89e-04 7.5k tok/s
+12-01 16:11:30 | step 4400/33432 loss 0.7548 acc 0.7845 lr 4.87e-04 25.9k tok/s
+12-01 16:12:33 | step 4600/33432 loss 0.7499 acc 0.7872 lr 4.86e-04 25.6k tok/s
+12-01 16:13:09 | checkpoint step 4709 (0.50h trained)
+12-01 16:13:39 | step 4800/33432 loss 0.7514 acc 0.7851 lr 4.84e-04 24.8k tok/s
+12-01 16:14:47 | step 5000/33432 loss 0.7316 acc 0.7915 lr 4.82e-04 23.6k tok/s
+12-01 16:15:59 | step 5200/33432 loss 0.7444 acc 0.7869 lr 4.81e-04 22.5k tok/s
+12-01 16:17:05 | step 5400/33432 loss 0.7154 acc 0.7955 lr 4.79e-04 24.4k tok/s
+12-01 16:18:23 | step 5600/33432 loss 0.7127 acc 0.7960 lr 4.77e-04 21.2k tok/s
+12-01 16:19:49 | step 5800/33432 loss 0.7248 acc 0.7922 lr 4.75e-04 18.8k tok/s
+12-01 16:21:08 | step 6000/33432 loss 0.6988 acc 0.8000 lr 4.73e-04 20.7k tok/s
+12-01 16:24:35 | EVAL step 6000: val_loss 0.6861 | CV-T 0.4450 CV-TR 0.4750 CV 0.4479
+12-01 16:24:36 |   new best -> C:\backup file d\lomba\task-3/work/ckpt/kebersamaan_f1/best.pt
+12-01 16:25:42 | step 6200/33432 loss 0.6982 acc 0.7993 lr 4.71e-04 5.9k tok/s
+12-01 16:26:48 | step 6400/33432 loss 0.6932 acc 0.8010 lr 4.68e-04 24.6k tok/s
+12-01 16:27:54 | step 6600/33432 loss 0.6922 acc 0.7991 lr 4.66e-04 24.9k tok/s
+12-01 16:28:18 | checkpoint step 6645 (0.75h trained)
+12-01 16:29:11 | step 6800/33432 loss 0.6787 acc 0.8047 lr 4.63e-04 21.3k tok/s
+12-01 16:30:18 | step 7000/33432 loss 0.6756 acc 0.8057 lr 4.61e-04 24.1k tok/s
+12-01 16:31:22 | step 7200/33432 loss 0.6695 acc 0.8078 lr 4.58e-04 24.7k tok/s
+12-01 16:32:30 | step 7400/33432 loss 0.6710 acc 0.8074 lr 4.56e-04 23.7k tok/s
+12-01 16:33:42 | step 7600/33432 loss 0.6579 acc 0.8110 lr 4.53e-04 22.5k tok/s
+12-01 16:34:50 | step 7800/33432 loss 0.6548 acc 0.8113 lr 4.50e-04 23.8k tok/s
+12-01 16:35:59 | step 8000/33432 loss 0.6501 acc 0.8124 lr 4.47e-04 23.8k tok/s
+12-01 16:39:11 | EVAL step 8000: val_loss 0.6349 | CV-T 0.5060 CV-TR 0.4900 CV 0.5045
+12-01 16:39:13 |   new best -> C:\backup file d\lomba\task-3/work/ckpt/kebersamaan_f1/best.pt
+12-01 16:40:22 | step 8200/33432 loss 0.6385 acc 0.8153 lr 4.45e-04 6.2k tok/s
+12-01 16:41:39 | step 8400/33432 loss 0.6368 acc 0.8169 lr 4.42e-04 21.0k tok/s
+12-01 16:42:44 | step 8600/33432 loss 0.6334 acc 0.8177 lr 4.38e-04 25.0k tok/s
+12-01 16:43:22 | checkpoint step 8697 (1.00h trained)
+Traceback (most recent call last):
+  File "C:\backup file d\lomba\task-3\work\analysis\local_train.py", line 19, in <module>
+    exec(compile(src, SRC, 'exec'), {'__name__': '__main__'})
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\backup file d\lomba\task-3\work\analysis\..\nb_src\kebersamaan_Task3_Notebook.py", line 1132, in <module>
+    dt = time.time() - t_log
+    ^^^^^^^^^^^^^
+  File "C:\backup file d\lomba\task-3\work\analysis\..\nb_src\kebersamaan_Task3_Notebook.py", line 1056, in train
+  File "C:\backup file d\lomba\task-3\work\analysis\..\nb_src\kebersamaan_Task3_Notebook.py", line 912, in train_step
+    t0 = time.time(); new = 0
+        ^^^^^^^^^^^^^^^
+  File "C:\Users\Ahmad Aqiela\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\_tensor.py", line 630, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Ahmad Aqiela\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\autograd\__init__.py", line 364, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Ahmad Aqiela\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\autograd\graph.py", line 865, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

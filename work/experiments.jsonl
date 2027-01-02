@@ -1,0 +1,4 @@
+{"date": "2026-11-30", "exp": "baseline_lookup_freq", "config": "no training", "cv_T": 0.0, "cv_TR": 0.0, "cv": 0.0, "train_time": "0", "notes": "mean of 3 T-sim seeds; split_v1"}
+{"date": "2026-11-30", "exp": "baseline_lookup_ctx", "config": "no training", "cv_T": 0.0, "cv_TR": 0.0, "cv": 0.0, "train_time": "0", "notes": "mean of 3 T-sim seeds; split_v1"}
+{"date": "2026-11-30", "exp": "baseline_identity", "config": "no training", "cv_T": 0.0, "cv_TR": 0.0, "cv": 0.0, "train_time": "0", "notes": "mean of 3 T-sim seeds; split_v1"}
+{"date": "2026-11-30", "exp": "baseline_charsub", "config": "no training", "cv_T": 0.09999999999999999, "cv_TR": 0.116, "cv": 0.10153191489361701, "train_time": "0", "notes": "mean of 3 T-sim seeds; split_v1"}

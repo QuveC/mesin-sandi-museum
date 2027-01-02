@@ -1,0 +1,21 @@
+VERSI ENCODER-ONLY (patuh aturan baru: tanpa komponen decoder)
+================================================================
+File: kebersamaan_Task3_Notebook.ipynb  (sumber: work/nb_src/kebersamaan_Task3_Notebook_enc.py)
+
+Arsitektur: transformer encoder-only (attention dua arah, hanya mask padding) + head CTC.
+Prediksi non-autoregresif dalam 1 forward pass. TIDAK memakai bobot decoder lama sama sekali.
+
+KAGGLE (disarankan, GPU T4 x2):
+  1. New Notebook -> File > Import Notebook -> pilih file .ipynb ini
+  2. Add Input: data kompetisi (JANGAN tambahkan dataset bobot lama v1/m2 - itu decoder)
+  3. Settings: Accelerator = GPU T4 x2, Internet off boleh
+  4. Save Version -> Save & Run All (Commit)
+  5. Default: melatih kebersamaan_e1 + kebersamaan_e2 paralel, masing-masing KB_HOURS=5 jam,
+     lalu inferensi (~beberapa menit). Output: /kaggle/working/submission.csv
+     dan work/kebersamaan_Task3_model_enc.pt (file model untuk dikumpulkan).
+  Kalau waktu mepet: edit sel Konfigurasi -> HOURS = 2.5 (atau berapa jam yang tersisa minus 1).
+
+COLAB (T4): taruh train/test/sample_submission di MyDrive/task-3/, Run all (melatih kebersamaan_e3).
+
+SUBMISSION FINAL di Kaggle: pilih HANYA submission dari notebook ini.
+Submission lama (LB 0.739 dan 0.801) dibuat dengan model decoder -> jangan dipilih.

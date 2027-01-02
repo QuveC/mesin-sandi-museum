@@ -1,0 +1,21 @@
+DATA_DIR C:\backup file d\lomba\task-3 | WORK_DIR C:\backup file d\lomba\task-3/work | Colab False | Kaggle False | SMOKE False
+GPU NVIDIA GeForce RTX 4050 Laptop GPU (6 GB) | AMP torch.bfloat16 | torch 2.10.0+cu128
+[{'exp': 'kebersamaan_v1', 'hours': 6.0, 'n_layers': 8, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m2', 'hours': 7.0, 'n_layers': 12, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m3', 'hours': 5.5, 'n_layers': 8, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m4', 'hours': 5.5, 'n_layers': 8, 'd_model': 640, 'n_heads': 10, 'dropout': 0.1, 'lr': 0.0004, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m5', 'hours': 5.5, 'n_layers': 10, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}] {'modes': 'AB', 'beam': 8, 'beam_A': 4, 'n_perm': 1, 'ttt_steps': 0, 'ttt_lr': 0.0001, 'ttt_batch': 8, 'ttt_max_rows': 7} | RUN_MODE = train | final model: C:\backup file d\lomba\task-3/work/kebersamaan_Task3_model.pt
+train (53300, 4) | test (9800, 5) | sample (4700, 3)
+holdout 1500 | TR-sim 1500 | train machines 2600 | train rows 32300
+example episode length 682 | first tokens: <bos> <s> nakuyot > fauuiod | misa > fica | gimri > qifti | yilmikli > iivkiuri | dukol > nuuov | teklore > re
+parameters: 32.19M
+100 eps 0.63s/ep
+200 eps 0.63s/ep
+300 eps 0.61s/ep
+400 eps 0.61s/ep
+baseline agg (mean prob)                 T 0.7680 TR 0.7450 CV 0.7658
+exact B, order0, mean lp                 T 0.7350 TR 0.6950 CV 0.7312
+exact B, all orders, mean lp             T 0.7440 TR 0.7000 CV 0.7398
+exact B, all orders, mean prob           T 0.7420 TR 0.7000 CV 0.7380
+log agg + 0.5 * mean lp                  T 0.7630 TR 0.7300 CV 0.7598
+agg + 0.5 * mean prob                    T 0.7670 TR 0.7400 CV 0.7644
+log agg + 1.0 * mean lp                  T 0.7640 TR 0.7300 CV 0.7607
+agg + 1.0 * mean prob                    T 0.7690 TR 0.7350 CV 0.7657
+log agg + 2.0 * mean lp                  T 0.7590 TR 0.7150 CV 0.7548
+agg + 2.0 * mean prob                    T 0.7590 TR 0.7250 CV 0.7557

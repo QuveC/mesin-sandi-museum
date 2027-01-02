@@ -1,0 +1,39 @@
+CARA MENJALANKAN DI KAGGLE (tim kebersamaan, Task 3)
+=====================================================
+
+Isi folder ini
+--------------
+1_notebook/
+    kebersamaan_Task3_Notebook_v4.ipynb       <- notebook utama (+-8,5 jam di GPU T4 x2)
+    kebersamaan_Task3_Notebook_v4_fast.ipynb  <- versi cepat (+-6,2 jam), pakai hanya jika harus selesai lebih awal
+2_dataset_bobot/                              <- diupload sebagai SATU dataset Kaggle
+    kebersamaan_v1_best.pt   (103 MB)
+    kebersamaan_v1_last.pt   (103 MB)
+    kebersamaan_m2_best.pt   (155 MB)
+    kebersamaan_m2_last.pt   (155 MB, sudah dikecilkan: tanpa state optimizer)
+
+Langkah
+-------
+1. Kaggle -> Datasets -> New Dataset -> upload SEMUA isi folder 2_dataset_bobot
+   (4 file .pt). Nama bebas, misalnya: kebersamaan-bobot. Private. Tunggu sampai selesai diproses.
+2. Kaggle -> Code -> New Notebook -> File -> Import Notebook -> pilih
+   1_notebook/kebersamaan_Task3_Notebook_v4.ipynb
+3. Di notebook: Add Input
+     a. data kompetisi Task 3 (Competition)
+     b. dataset kebersamaan-bobot (dari langkah 1)
+   (Output notebook m2 kemarin TIDAK perlu lagi; bobot m2 sudah ada di dataset ini.)
+4. Settings -> Accelerator -> GPU T4 x2.  Internet boleh off.
+5. Save Version -> Save & Run All (Commit). Tidak perlu mengubah apa pun di dalam notebook.
+
+Cek log setelah 10-15 menit
+---------------------------
+Harus muncul:
+    imported /kaggle/input/.../kebersamaan_v1_best.pt   (dan v1_last, m2_best, m2_last)
+    training round on 2 GPU(s): ['kebersamaan_m3', 'kebersamaan_f2']
+Lalu tiap 10 menit: [kebersamaan_m3] running | ... step ...
+Jika muncul "training round on 1 GPU(s)" -> accelerator belum T4 x2, stop lalu ganti.
+
+Hasil
+-----
+Setelah selesai (+-8,5 jam): tab Output -> submission.csv (siap submit).
+Bobot model baru ada di Output: work/ckpt/kebersamaan_m3, _m4, _f2, _f3 (dipakai lagi untuk run final besok).

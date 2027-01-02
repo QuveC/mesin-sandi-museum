@@ -1,0 +1,9 @@
+hypothesis,machines_consistent
+word only,0.0011437908496732027
+word + idx%2,0.007614379084967321
+word + idx%3,0.05277777777777778
+word + #chars before %2,0.003758169934640523
+word + prev last char,0.12477124183006535
+word + word index,0.21287581699346406
+word + prev word,0.6403921568627451
+word + full input prefix,1.0

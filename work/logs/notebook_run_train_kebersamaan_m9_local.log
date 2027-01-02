@@ -1,0 +1,54 @@
+12-01 14:41:01 | stage kebersamaan_v1 already done -> skipped
+12-01 14:41:01 | stage kebersamaan_m2 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 14:41:01 | stage kebersamaan_m3 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 14:41:01 | stage kebersamaan_m4 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 14:41:01 | stage kebersamaan_m5 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 14:41:01 | stage kebersamaan_m6 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 14:41:01 | stage kebersamaan_m7 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 14:41:01 | stage kebersamaan_m8 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 14:41:01 | === STAGE kebersamaan_m9: {'d_model': 512, 'n_heads': 8, 'wd': 0.1, 'grad_clip': 1.0, 'tokens_per_batch': 12000, 'p_tlike': 0.5, 'max_queries': 3, 'eval_every': 2000, 'eval_T': 200, 'eval_TR': 200, 'eval_beam': 4, 'ckpt_minutes': 15, 'exp': 'kebersamaan_m9', 'hours': 5.0, 'n_layers': 8, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}
+12-01 14:41:24 | benchmark 0.515s/step -> total_steps 32183 for 5.0h
+12-01 14:42:24 | step 200/32183 loss 2.7335 acc 0.2213 lr 1.01e-04 27.2k tok/s
+12-01 14:43:23 | step 400/32183 loss 1.9549 acc 0.4888 lr 2.01e-04 27.4k tok/s
+12-01 14:44:22 | step 600/32183 loss 1.6253 acc 0.5874 lr 3.00e-04 27.7k tok/s
+12-01 14:45:20 | step 800/32183 loss 1.4495 acc 0.6377 lr 4.01e-04 28.0k tok/s
+12-01 14:46:18 | step 1000/32183 loss 1.3869 acc 0.6513 lr 5.00e-04 27.7k tok/s
+12-01 14:47:16 | step 1200/32183 loss 1.3115 acc 0.6646 lr 5.00e-04 28.4k tok/s
+12-01 14:48:13 | step 1400/32183 loss 1.1870 acc 0.6924 lr 5.00e-04 28.3k tok/s
+12-01 14:49:11 | step 1600/32183 loss 1.1071 acc 0.7083 lr 5.00e-04 28.2k tok/s
+12-01 14:50:09 | step 1800/32183 loss 1.0365 acc 0.7242 lr 4.99e-04 27.9k tok/s
+12-01 14:51:07 | step 2000/32183 loss 0.9593 acc 0.7417 lr 4.99e-04 28.0k tok/s
+12-01 14:53:17 | EVAL step 2000: val_loss 0.9005 | CV-T 0.3050 CV-TR 0.3000 CV 0.3045
+12-01 14:53:18 |   new best -> C:\backup file d\lomba\task-3/work/ckpt/kebersamaan_m9/best.pt
+12-01 14:54:17 | step 2200/32183 loss 0.9185 acc 0.7503 lr 4.98e-04 8.5k tok/s
+12-01 14:55:15 | step 2400/32183 loss 0.8771 acc 0.7584 lr 4.98e-04 28.0k tok/s
+12-01 14:56:13 | step 2600/32183 loss 0.8569 acc 0.7626 lr 4.97e-04 27.5k tok/s
+12-01 14:56:29 | checkpoint step 2643 (0.25h trained)
+12-01 14:57:15 | step 2800/32183 loss 0.8397 acc 0.7663 lr 4.96e-04 26.1k tok/s
+12-01 14:58:13 | step 3000/32183 loss 0.8283 acc 0.7676 lr 4.95e-04 28.3k tok/s
+12-01 14:59:10 | step 3200/32183 loss 0.8226 acc 0.7692 lr 4.94e-04 28.3k tok/s
+12-01 15:00:08 | step 3400/32183 loss 0.7947 acc 0.7765 lr 4.93e-04 28.1k tok/s
+12-01 15:01:08 | step 3600/32183 loss 0.8035 acc 0.7731 lr 4.92e-04 27.5k tok/s
+12-01 15:02:06 | step 3800/32183 loss 0.7648 acc 0.7843 lr 4.91e-04 27.4k tok/s
+12-01 15:03:06 | step 4000/32183 loss 0.7604 acc 0.7837 lr 4.89e-04 27.5k tok/s
+12-01 15:05:27 | EVAL step 4000: val_loss 0.7623 | CV-T 0.4030 CV-TR 0.4100 CV 0.4037
+12-01 15:05:28 |   new best -> C:\backup file d\lomba\task-3/work/ckpt/kebersamaan_m9/best.pt
+12-01 15:06:28 | step 4200/32183 loss 0.7520 acc 0.7860 lr 4.88e-04 8.0k tok/s
+12-01 15:07:27 | step 4400/32183 loss 0.7479 acc 0.7887 lr 4.86e-04 27.6k tok/s
+12-01 15:08:25 | step 4600/32183 loss 0.7479 acc 0.7869 lr 4.85e-04 27.9k tok/s
+12-01 15:09:24 | step 4800/32183 loss 0.7187 acc 0.7963 lr 4.83e-04 27.8k tok/s
+12-01 15:10:22 | step 5000/32183 loss 0.7285 acc 0.7930 lr 4.81e-04 27.7k tok/s
+12-01 15:11:22 | step 5200/32183 loss 0.7114 acc 0.7974 lr 4.79e-04 27.3k tok/s
+12-01 15:11:35 | checkpoint step 5224 (0.50h trained)
+12-01 15:12:27 | step 5400/32183 loss 0.6997 acc 0.8008 lr 4.77e-04 24.8k tok/s
+12-01 15:13:26 | step 5600/32183 loss 0.6914 acc 0.8026 lr 4.75e-04 27.3k tok/s
+12-01 15:14:26 | step 5800/32183 loss 0.6945 acc 0.8033 lr 4.73e-04 27.0k tok/s
+12-01 15:18:28 | step 6000/32183 loss 0.6736 acc 0.8085 lr 4.70e-04 6.8k tok/s
+12-01 15:21:16 | EVAL step 6000: val_loss 0.6680 | CV-T 0.4750 CV-TR 0.4800 CV 0.4755
+12-01 15:21:17 |   new best -> C:\backup file d\lomba\task-3/work/ckpt/kebersamaan_m9/best.pt
+12-01 15:26:40 | checkpoint step 6085 (0.75h trained)
+12-01 15:38:00 | step 6200/32183 loss 0.6717 acc 0.8085 lr 4.68e-04 1.4k tok/s
+12-01 15:38:59 | step 6400/32183 loss 0.6804 acc 0.8071 lr 4.66e-04 27.8k tok/s
+12-01 15:39:58 | step 6600/32183 loss 0.6651 acc 0.8104 lr 4.63e-04 27.5k tok/s
+12-01 15:40:57 | step 6800/32183 loss 0.6738 acc 0.8081 lr 4.61e-04 27.5k tok/s
+12-01 15:41:43 | checkpoint step 6947 (1.00h trained)

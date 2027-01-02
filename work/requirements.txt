@@ -1,0 +1,11 @@
+# Task 3 "Mesin Sandi Museum" - runtime dependencies (Colab ships all of these preinstalled)
+# Tested locally with: torch 2.10.0+cu128, numpy 2.4.6, pandas 3.0.3, matplotlib 3.10.9, tqdm 4.68.4
+torch>=2.3          # SDPA attention, torch.amp.GradScaler('cuda')
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+tqdm>=4.66
+# notebook building only (not needed to run inference)
+nbformat>=5.9
+jupytext>=1.16
+nbclient>=0.10

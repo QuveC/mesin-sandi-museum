@@ -1,0 +1,9 @@
+@"
+*.zip
+*.pt
+results_extract/
+colab_v1_extract/
+work/ckpts/
+work/ckpt/
+UPLOAD_KAGGLE/2_dataset_bobot/
+"@ | Out-File -FilePath .gitignore -Encoding utf8

@@ -1,0 +1,18 @@
+12-01 17:25:22 | stage kebersamaan_v1 already done -> skipped
+12-01 17:25:22 | stage kebersamaan_m2 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:22 | stage kebersamaan_m3 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:22 | stage kebersamaan_m4 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:22 | stage kebersamaan_m5 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:22 | stage kebersamaan_m6 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:22 | stage kebersamaan_m7 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:22 | stage kebersamaan_m8 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:23 | stage kebersamaan_m9 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:23 | stage kebersamaan_m10 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:23 | stage kebersamaan_m11 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:23 | stage kebersamaan_m12 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:23 | stage kebersamaan_f1 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:23 | stage kebersamaan_f2 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:23 | stage kebersamaan_f3 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:23 | stage kebersamaan_f4 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:23 | stage kebersamaan_f5 not trained in this run (TRAIN_ONLY) -> used only if its weights exist
+12-01 17:25:23 | === STAGE kebersamaan_v1f: {'d_model': 512, 'n_heads': 8, 'wd': 0.1, 'grad_clip': 1.0, 'tokens_per_batch': 12000, 'p_tlike': 0.5, 'max_queries': 3, 'eval_every': 2000, 'eval_T': 200, 'eval_TR': 200, 'eval_beam': 4, 'ckpt_minutes': 15, 'exp': 'kebersamaan_v1f', 'hours': 1.5, 'n_layers': 8, 'dropout': 0.0, 'lr': 0.0002, 'min_lr_ratio': 0.05, 'warmup': 300, 'init': 'kebersamaan_v1', 'feats': 2}

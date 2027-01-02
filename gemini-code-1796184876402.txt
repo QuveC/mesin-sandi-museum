@@ -1,0 +1,8 @@
+Audit my Datavidia 11.0 Task-3 workspace, notebooks, scripts, and dependencies to ensure full compliance with the competition rule banning any model architecture containing a decoder component (including autoregressive/generative LLMs and encoder-decoder/seq2seq models) across training, inference, feature generation, and final private leaderboard submissions.
+
+Do the following:
+1. Scan all files in the repository/workspace for model imports, Hugging Face model IDs, API calls, custom layers, and training/inference pipelines.
+2. Flag any component that uses a decoder-only model (e.g., GPT, LLaMA, Qwen, Mistral, Gemma) or an encoder-decoder model (e.g., T5, BART, mBART, MarianMT, Whisper, or custom decoder blocks).
+3. Identify safe alternatives where applicable (such as encoder-only models like BERT/RoBERTa/DeBERTa for representation/classification, or non-decoder tabular/ML/DL models like LightGBM, XGBoost, CatBoost, or standard MLP/CNN/RNN/BiLSTM architectures without generative decoders).
+4. List exact files, line numbers, or model names that need changes, and verify that both the primary submission and any backup/ensemble submission selected for the private leaderboard contain zero decoder components.
+5. Keep code edits clean and modular without unnecessary inline comments unless requested. Do not modify files until you show me the audit findings and proposed plan.

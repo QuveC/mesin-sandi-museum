@@ -1,0 +1,27 @@
+DATA_DIR C:\backup file d\lomba\task-3 | WORK_DIR C:\backup file d\lomba\task-3/work | Colab False | Kaggle False | SMOKE False
+GPU NVIDIA GeForce RTX 4050 Laptop GPU (6 GB) | AMP torch.bfloat16 | torch 2.10.0+cu128
+[{'exp': 'kebersamaan_v1', 'hours': 6.0, 'n_layers': 8, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m2', 'hours': 7.0, 'n_layers': 12, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m3', 'hours': 5.5, 'n_layers': 8, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m4', 'hours': 5.5, 'n_layers': 8, 'd_model': 640, 'n_heads': 10, 'dropout': 0.1, 'lr': 0.0004, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}, {'exp': 'kebersamaan_m5', 'hours': 5.5, 'n_layers': 10, 'dropout': 0.1, 'lr': 0.0005, 'min_lr_ratio': 0.05, 'warmup': 1000, 'init': None}] {'modes': 'AB', 'beam': 8, 'beam_A': 4, 'n_perm': 1, 'ttt_steps': 0, 'ttt_lr': 0.0001, 'ttt_batch': 8, 'ttt_max_rows': 7, 'wA': 2.0} | RUN_MODE = train | final model: C:\backup file d\lomba\task-3/work/kebersamaan_Task3_model.pt
+train (53300, 4) | test (9800, 5) | sample (4700, 3)
+holdout 1500 | TR-sim 1500 | train machines 2600 | train rows 32300
+example episode length 682 | first tokens: <bos> <s> nakuyot > fauuiod | misa > fica | gimri > qifti | yilmikli > iivkiuri | dukol > nuuov | teklore > re
+parameters: 32.19M
+M2 100 3.56s/ep
+M2 200 3.42s/ep
+M2 300 3.00s/ep
+M2 400 2.76s/ep
+M2L 100 3.56s/ep
+M2L 200 3.38s/ep
+M2L 300 2.97s/ep
+M2L 400 2.73s/ep
+v1 b+l  wA=1                             T 0.7670 TR 0.7450 CV 0.7649
+m2 b+l  wA=1                             T 0.7760 TR 0.7350 CV 0.7721
+v1 b+l + m2 b+l  wA=1                    T 0.7980 TR 0.7400 CV 0.7924
+v1 b+l  wA=2                             T 0.7740 TR 0.7450 CV 0.7712
+m2 b+l  wA=2                             T 0.7790 TR 0.7300 CV 0.7743
+v1 b+l + m2 b+l  wA=2                    T 0.7970 TR 0.7600 CV 0.7935
+v1 b+l  wA=4                             T 0.7770 TR 0.7550 CV 0.7749
+m2 b+l  wA=4                             T 0.7770 TR 0.7300 CV 0.7725
+v1 b+l + m2 b+l  wA=4                    T 0.8050 TR 0.7600 CV 0.8007
+v1 best only A4+B8                       T 0.7590 TR 0.7150 CV 0.7548
+m2 best only A4+B8                       T 0.7730 TR 0.7200 CV 0.7679
+v1 best + m2 best  wA=2                  T 0.7950 TR 0.7450 CV 0.7902
